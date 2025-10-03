@@ -1,0 +1,84 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "kittycatcasey_freezeblocker:blocking_torch_1",
+          "condition": "minecraft:block_state_property",
+          "block": "kittycatcasey_freezeblocker:blocking_torch",
+          "properties": {
+            "blocking_torch_strength": "1"
+          }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kittycatcasey_freezeblocker:blocking_torch_2",
+          "condition": "minecraft:block_state_property",
+          "block": "kittycatcasey_freezeblocker:blocking_torch",
+          "properties": {
+            "blocking_torch_strength": "2"
+          }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kittycatcasey_freezeblocker:blocking_torch_3",
+          "condition": "minecraft:block_state_property",
+          "block": "kittycatcasey_freezeblocker:blocking_torch",
+          "properties": {
+            "blocking_torch_strength": "3"
+          }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kittycatcasey_freezeblocker:blocking_torch_4",
+          "condition": "minecraft:block_state_property",
+          "block": "kittycatcasey_freezeblocker:blocking_torch",
+          "properties": {
+            "blocking_torch_strength": "4"
+          }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kittycatcasey_freezeblocker:blocking_torch_5",
+          "condition": "minecraft:block_state_property",
+          "block": "kittycatcasey_freezeblocker:blocking_torch",
+          "properties": {
+            "blocking_torch_strength": "5"
+          }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kittycatcasey_freezeblocker:blocking_torch_6",
+          "condition": "minecraft:block_state_property",
+          "block": "kittycatcasey_freezeblocker:blocking_torch",
+          "properties": {
+            "blocking_torch_strength": "6"
+          }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kittycatcasey_freezeblocker:blocking_torch_7",
+          "condition": "minecraft:block_state_property",
+          "block": "kittycatcasey_freezeblocker:blocking_torch",
+          "properties": {
+            "blocking_torch_strength": "7"
+          }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kittycatcasey_freezeblocker:blocking_torch_8",
+          "condition": "minecraft:block_state_property",
+          "block": "kittycatcasey_freezeblocker:blocking_torch",
+          "properties": {
+            "blocking_torch_strength": "8"
+          }
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "kittycatcasey_freezeblocker:blocks/blocking_torch"
+}

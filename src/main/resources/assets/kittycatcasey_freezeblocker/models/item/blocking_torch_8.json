@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "kittycatcasey_freezeblocker:block/blocking_torch_8"
+  }
+}

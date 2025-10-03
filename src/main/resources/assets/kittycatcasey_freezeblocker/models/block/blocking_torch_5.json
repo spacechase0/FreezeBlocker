@@ -1,0 +1,7 @@
+{
+   "parent": "block/template_torch",
+   "textures": {
+       "torch": "kittycatcasey_freezeblocker:block/blocking_torch_5"
+   },
+  "render_type": "minecraft:cutout_mipped"
+}
